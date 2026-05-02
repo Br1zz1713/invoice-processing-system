@@ -1,0 +1,10 @@
+# Root gitignore to protect all subprojects
+node_modules
+.env
+.env.local
+*.log
+dist
+dev.db
+uploads/
+test-samples/
+artifacts/development-scripts/

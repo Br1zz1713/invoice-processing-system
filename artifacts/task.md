@@ -1,0 +1,14 @@
+- [x] Project Organization & Cleanup
+    - [x] Create `test-samples` folder in API
+    - [x] Move 4 recent invoices to `test-samples`
+    - [x] Delete redundant test files and scripts
+    - [x] Create `artifacts` folder in root
+    - [x] Move scratch scripts to `artifacts/development-scripts`
+    - [x] Clean up root folder (test-ui-invoice.pdf)
+- [ ] Documentation
+    - [ ] Update main `README.md` with professional template
+- [ ] Implementation (Roadmap)
+    - [ ] Phase 1: Foundation
+    - [ ] Phase 2: Core Functionality
+    - [ ] Phase 3: AI Assistant
+    - [ ] Phase 4: UI/UX Polish

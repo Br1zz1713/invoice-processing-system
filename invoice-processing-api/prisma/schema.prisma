@@ -1,0 +1,25 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Invoice {
+  id             String   @id @default(cuid())
+  filename       String
+  status         String   @default("uploaded") // uploaded, processing, completed, failed
+  extracted_data String?  // Store JSON as string in SQLite
+  error_message  String?  // Store failure reason
+  created_at     DateTime @default(now())
+  updated_at     DateTime @updatedAt
+
+  @@index([status, created_at])
+}
+
